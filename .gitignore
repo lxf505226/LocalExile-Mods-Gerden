@@ -1,0 +1,17 @@
+# Built mods reach players through releases, never through the repository.
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+*.zip
+*.nupkg
+
+# Editor and OS files.
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "mods": [
+    {
+      "id": "afflictionrelics",
+      "name": "Affliction Relics",
+      "description": "Brings back Affliction's That Which Was Taken and Wildwood charms as natural drops (charm sockets come with the Wildwood Primalist).",
+      "author": "Gerden",
+      "version": "1.0.6",
+      "compatibleClientVersions": [
+        "0.7.3-beta",
+        "0.8.0-beta",
+        "0.9.0-beta",
+        "0.9.1-beta"
+      ],
+      "kind": "script",
+      "type": "script",
+      "path": "mods/afflictionrelics",
+      "depends": [
+        "Game"
+      ],
+      "leagues": "all",
+      "settings": true
+    },
+    {
+      "id": "forbiddencrafting",
+      "name": "Forbidden Crafting",
+      "description": "Crafting currencies that move, empower and add modifiers, among them unique items' modifiers, Necropolis, runesmithing, Labyrinth enchantments and Scourge modifiers, and a Forbidden Orb of Siphoning beside Siphon Orb.",
+      "author": "Gerden",
+      "version": "0.6.3",
+      "compatibleClientVersions": [
+        "0.8.0-beta",
+        "0.9.0-beta",
+        "0.9.1-beta"
+      ],
+      "kind": "script",
+      "type": "script",
+      "path": "mods/forbiddencrafting",
+      "depends": [
+        "Game"
+      ],
+      "leagues": "all",
+      "settings": true
+    }
+  ]
+}
